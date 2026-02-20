@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* mulish */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* open sans  */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* italic */
+@import url('https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Italianno&family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@theme {
+
+    /* font-family */
+
+    --font-Mulish: "Mulish", sans-serif;
+    --font-OpenSans: "Open Sans", sans-serif;
+    --font-italic: "Italianno", cursive;
+
+    /* color */
+
+    --color-green: #89D32A;
+    --color-dark_green: #36B37E;
+    --color-light_green: #36b37f22;
+    --color-black-31: #313131;
+    --color-black-67: #676767;
+    --color-yellow: #F3A100;
+    --color-6A: #6A6A6A;
+    --color-light_6A: #6a6a6a1d;
+
+    /* breakpoints */
+
+    --breakpoint-*: initial;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1170px;
+    --breakpoint-xxl: 1400px;
+}
+
+@utility  container{
+    @apply w-full m-auto;
+}
+@utility padding{
+    @apply py-15 lg:py-25 md:py-20 px-5;
+}
+
+
+@utility section_heading-1 {
+    @apply lg:text-[40px] md:text-[32px] text-[25px] md:font-bold font-semibold text-center lg:pb-5 pb-4 lg:pt-7.5 pt-5 lg:leading-12 md:leading-10 leading-8; 
+}
+@utility section_heading-2 {
+    @apply text-black-67 lg:text-[16px] md:text-[14px] text-[12px] font-normal text-center md:w-145 m-auto w-full lg:leading-7.5 md:leading-7 leading-6; 
+}
+@utility small_letter{
+    @apply text-black-67 lg:text-[16px] md:text-[14px] text-[12px] lg:leading-7 md:leading-6 leading-5 font-normal;
+}
+@utility btn{
+    @apply text-white lg:text-[20px] text-[16px] font-bold lg:py-4 py-3 lg:px-7.5 px-6.5 bg-green rounded-[10px] shadow-lg hover:shadow-xl duration-300 cursor-pointer;
+}
+
+
+

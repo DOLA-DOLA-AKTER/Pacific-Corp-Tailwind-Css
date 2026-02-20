@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacific Corp</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-white text-black-31 font-OpenSans">
+
+    <nav class="w-full py-5">
+        <div class="container">
+            <div class="xl:flex items-center justify-between px-5 xl:px-0">
+                <!-- logo -->
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center xl:gap-5 gap-3.5">
+                        <div><img src="./assets/logo.png" alt="logo"></div>
+                        <h4 class="lg:text-[35px] md:text-[30px] text-[22px] font-bold">Pacific Corp.</h4>
+                    </div>
+                    <!-- menu-button -->
+                    <div class="xl:hidden text-3xl text-black cursor-pointer">
+                        <i class="fa-solid fa-bars" id="hamburger"></i>
+                    </div>
+                </div>
+
+                <div id="nav-menu" class=" absolute z-1 xl:static bg-white min-h-[60vh] left-0 -top-full w-full xl:flex xl:w-auto gap-55 items-center xl:min-h-fit py-6 xl:py-0">
+                    <!-- menu -->
+                    <ul class="nav-link flex flex-col xl:flex-row items-center text-[16px] font-normal text-black-67 lg:gap-7.5 gap-5">
+                        <li><a href="#" class="cursor-pointer">Home</a></li>
+                        <li><a href="#" class="cursor-pointer">Pages</a></li>
+                        <li><a href="#" class="cursor-pointer">Services</a></li>
+                        <li><a href="#" class="cursor-pointer">Portfolio</a></li>
+                        <li><a href="#" class="cursor-pointer">Blog</a></li>
+                        <li><a href="#" class="cursor-pointer">Contact Us</a></li>
+                    </ul>
+                    <!-- button -->
+                    <div class="flex items-center justify-center xl:mt-0 mt-4.5">
+                        <button class="btn">
+                            Call Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Navber End -->
+
+    <section id="banner">
+        <div class="container" class="px-5">
+            <div class="flex flex-col xl:flex-row items-center gap-13 xl:py-20 lg:py-8 px-5 xl:px-0">
+                <!-- banner_info -->
+                <div class="lg:w-163 w-full">
+                    <h1 class="xl:text-[70px] md:text-[55px] text-[40px] xl:leading-[90px] md:leading-[75px] leading-[60px] font-bold">We Are Ready To Make Your New Life Happier.</h1>
+                    <p class="xl:w-156.75 w-full lg:pt-7.5 pt-6  xl:pb-10 pb-8 text-black-67 xl:text-[20px] md:text-[18px] text-[16px] xl:leading-[36px] md:leading-[30px] leading-[24px] font-normal">We work with several leading insurance companies to secure insurance coverages tailored to meet your needs.</p>
+                    <button class="btn">Get a consultation</button>
+                </div>
+                <!-- banner_image -->
+                <div class="xl:absolute xl:right-0">
+                    <img src="./assets/bg-img.png" alt="background_img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Part End -->
+
+    <section id="services" class="padding">
+        <div class="container">
+            <div>
+                <div class="grid text-center lg:gap-5 gap-4">
+                    <h4 class="text-green uppercase tracking-widest font-bold">Our Services
+                    </h4>
+                    <div class="border-t-2 border-dashed border-black w-60 mx-auto ">
+                    </div>
+                </div>
+                <h2 class="section_heading-1">Insurance made simple for you</h2>
+                <p class="section_heading-2">We work with several leading insurance companies to secure insurance coverages tailored to meet your needs.</p>
+            </div>
+            <div class="lg:pt-35 pt-10 grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 justify-between gap-7.5"> 
+                <div class="md:w-92.5 w-full lg:h-100 xl:hover:-mt-20 hover:-mt-5 shadow-xl duration-300 rounded-[10px] bg-gray-100 lg:translate-x-0 md:translate-x-1/2">
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon1.png" alt="home">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">Home insurance</h4>
+                        <p class="small_letter pb-2">Home insurance is a type of insurance policy that provides cover for your home.</p>
+                        <div class="flex items-center justify-center gap-1.5">
+                            <h5 class="lg:text-[16px] text-[14px] leading-7 font-bold">Learn more</h5>
+                            <i class="fa-solid fa-arrow-right lg:text-[14px] text-[12px]"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-92.5 w-full lg:h-100 xl:hover:-mt-20 hover:-mt-5 shadow-xl duration-300 rounded-[10px] bg-gray-100 lg:translate-x-0 md:translate-x-1/2">
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon2.png" alt="icon2">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">Life Insurance</h4>
+                        <p class="small_letter pb-2">Helping you bridge gaps in your
+                        health care coverage during
+                        times of transition</p>
+                        <div class="flex items-center justify-center gap-1.5">
+                            <h5 class="lg:text-[16px] text-[14px] leading-7 font-bold">Learn more</h5>
+                            <i class="fa-solid fa-arrow-right lg:text-[14px] text-[12px]"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-92.5 w-full lg:h-100 xl:hover:-mt-20 hover:-mt-5 shadow-xl duration-300 rounded-[10px] bg-gray-100 xl:translate-x-0 md:translate-x-1/2">
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon3.png" alt="icon3">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">Car Insurance</h4>
+                        <p class="small_letter pb-2">Car insurance is a type of 
+                        insurance policy that provides
+                        cover for your car.</p>
+                        <div class="flex items-center justify-center gap-1.5">
+                            <h5 class="lg:text-[16px] text-[14px] leading-7 font-bold">Learn more</h5>
+                            <i class="fa-solid fa-arrow-right lg:text-[14px] text-[12px]"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services End -->
+
+    <section id="image" class="padding pb-50 md:pb-0">
+        <div class="container">
+            <div class="group relative w-full ">
+
+                <img src="./assets/bg_img2.png" alt="bg-img2">
+
+                <div class="bg-white shadow-xl rounded-[10px] absolute md:top-1/2 lg:left-11 md:left-8 md:-translate-y-1/2 w-full lg:w-92.5 md:w-70 md:opacity-0 group-hover:opacity-100 duration-300">
+                    <div class="lg:py-12 py-6 lg:pl-13.5 pl-7 lg:pr-9 pr-4">
+                        <div class="text-green lg:text-[40px] text-[20px]">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <p class="small_letter lg:pt-5 pt-3 lg:pb-7.5 pb-4">This platform is one of the best companies I have dealt with in Indonesia. They’re always happy to help, and i wouldn’t hesitate to recommend them.</p>
+
+                        <h5 class="pb-2 lg:text-[20px] text-[16px] font-bold leading-7">Daniel Anderson</h5>
+
+                        <div class="flex items-center gap-2">
+                            <div class="text-dark_green text-[8px] lg:py-1.5 py-1 lg:px-1.5 px-1 rounded-full bg-light_green font-bold">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <p class="lg:text-[16px] text-[14px] text-black-67 font-italic">Verified customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image End-->
+
+    <section id="benefits" class="padding">
+        <div class="container">
+            <div>
+                <div class="grid text-center lg:gap-5 gap-4">
+                    <h4 class="text-green uppercase tracking-widest font-bold">your benefits
+                    </h4>
+                    <div class="border-t-2 border-dashed border-black w-60 mx-auto ">
+                    </div>
+                </div>
+                <h2 class="section_heading-1">We’re Your Right Insurance Advocate</h2>
+                <p class="section_heading-2">We work with several leading insurance companies to secure insurance coverages tailored to meet your needs.</p>
+            </div>
+            <div class="lg:pt-12 pt-10 grid grid-cols-1 md:grid-cols-2
+            xl:grid-cols-3 gap-7.5">
+                <div class="lg:w-92.5 w-full lg:h-100 hover:shadow-xl hover:bg-white duration-300 rounded-[10px] bg-gray-100">
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon4.png" alt="icon4">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">We’re unbiased</h4>
+                        <p class="small_letter pb-2">Our online tools help you decide what
+                        product is best for you. We’re here to insurance plan you choose.</p>
+                    </div>
+                </div>
+                <div class="lg:w-92.5 w-full lg:h-100 hover:shadow-xl hover:bg-white duration-300 rounded-[10px] bg-gray-100">
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon5.png" alt="icon4">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">We have the best prices</h4>
+                        <p class="small_letter pb-2">Our insurance plans offers are priced the same everywhere else. We just make them easier for you to find.</p>
+                    </div>
+                </div>
+                <div class="lg:w-92.5 w-full lg:h-100 hover:shadow-xl hover:bg-white duration-300 rounded-[10px] bg-gray-100 md:translate-x-1/2 xl:translate-x-0"> 
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon6.png" alt="icon4">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">We’re your insurance advocate</h4>
+                        <p class="small_letter pb-2">We will deal with the insurance
+                        companies for you, even after you’ve bought your plan.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 mt-10 max-w-3xl mx-auto">
+                <div class="lg:w-92.5 w-full lg:h-100 hover:shadow-xl hover:bg-white duration-300 rounded-[10px] bg-gray-100"> 
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon7.png" alt="icon4">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">We’re availabe 24/7</h4>
+                        <p class="small_letter pb-2">We’re commited to making applying for
+                        insurance as simple as can 
+                        be for our customers.</p>
+                    </div>
+                </div>
+                <div class="lg:w-92.5 w-full lg:h-100 hover:shadow-xl hover:bg-white duration-300 rounded-[10px] bg-gray-100"> 
+                    <div class="lg:py-10 py-7 lg:px-11.5 px-8.5 text-center">
+                        <div class="flex items-center justify-center">
+                            <img src="./assets/icon8.png" alt="icon4">
+                        </div>
+                        <h4 class="lg:text-2xl md:text-[21px] text-[18px] lg:leading-8 md:leading-7 leading-6 font-bold lg:pt-7.5 pt-5 lg:pb-5 pb-3">We make insurance simple</h4>
+                        <p class="small_letter pb-2">We’re commited to making applying for
+                        insurance as simple as can 
+                        be for our customers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- your benefits End -->
+
+    <section id="tips" class="padding">
+        <div class="container">
+            <div>
+                <div class="grid text-center lg:gap-5 gap-4">
+                    <h4 class="text-green uppercase tracking-widest font-bold">our tips for you
+                    </h4>
+                    <div class="border-t-2 border-dashed border-black w-60 mx-auto ">
+                    </div>
+                </div>
+                <h2 class="section_heading-1">Reinventing Your Protection</h2>
+                <p class="section_heading-2">We share common trends, strategies ideas, opinion, short & log
+                stories from the team behind company</p>
+            </div>
+            <div class="xl:pt-12 pt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10 items-center">
+                <div class="group md:w-92.5 w-full md:h-115 h-90 relative">
+                    <img src="./assets/img_1.png" alt="img_1" class="md:w-92.5 w-full md:h-115 h-90 md:group-hover:h-58 group-hover:h-50 duration-300">
+                    <div class="md:w-81.5 w-full m-auto text-center opacity-0 group-hover:opacity-100 dutation-300 pt-5 grid items-center justify-center absolute bottom-0 md:left-5 duration-300">
+                        <h3 class="pb-2.5 font-semibold lg:text-2xl md:text-[21px] text-[18px] lg:leading-10 md:leading-8 leading-6">How to prevent and protect your family from Carbon monoxide</h3>
+                        <p class="small_letter">We share common trends, strategies ideas, opinion, short & log
+                        stories from the team behind company.</p>
+                    </div>
+                </div>
+                <div class="group md:w-92.5 w-full md:h-115 h-90 relative">
+                    <img src="./assets/img_2.png" alt="img_1" class="md:w-92.5 w-full md:h-115 h-90 md:group-hover:h-58 group-hover:h-50 duration-300">
+                    <div class="md:w-81.5 w-full m-auto text-center opacity-0 group-hover:opacity-100 dutation-300 pt-5 grid items-center justify-center absolute bottom-0 md:left-5 duration-300">
+                        <h3 class="pb-2.5 font-semibold lg:text-2xl md:text-[21px] text-[18px] lg:leading-10 md:leading-8 leading-6">How to prevent and protect your family from Carbon monoxide</h3>
+                        <p class="small_letter">We share common trends, strategies ideas, opinion, short & log
+                        stories from the team behind company.</p>
+                    </div>
+                </div>
+                <div class="group md:w-92.5 w-full md:h-115 h-90 relative md:translate-x-1/2 xl:translate-x-0 translate-x-0">
+                    <img src="./assets/img_3.png" alt="img_1" class="md:w-92.5 w-full md:h-115 h-90 md:group-hover:h-58 group-hover:h-50 duration-300">
+                    <div class="md:w-81.5 w-full m-auto text-center opacity-0 group-hover:opacity-100 dutation-300 pt-5 grid items-center justify-center absolute bottom-0 md:left-5 duration-300">
+                        <h3 class="pb-2.5 font-semibold lg:text-2xl md:text-[21px] text-[18px] lg:leading-10 md:leading-8 leading-6">How to prevent and protect your family from Carbon monoxide</h3>
+                        <p class="small_letter">We share common trends, strategies ideas, opinion, short & log
+                        stories from the team behind company.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- our tips for you End -->
+
+    <section id="testimonial" class="padding">
+        <div class="container">
+            <div>
+                <div class="grid text-center lg:gap-5 gap-4">
+                    <h4 class="text-green uppercase tracking-widest font-bold">testimonial
+                    </h4>
+                    <div class="border-t-2 border-dashed border-black w-60 mx-auto ">
+                    </div>
+                </div>
+                <h2 class="section_heading-1">What Our Customer Have To Says</h2>
+                <p class="section_heading-2">We share common trends, strategies ideas, Opinion, short & log
+                stories from the team behind company</p>
+            </div>
+            <div class="xl:pt-12 pt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10 items-center">
+                <div class="lg:w-92.5 w-full lg:h-100 shadow-lg hover:shadow-xl duration-300 rounded-[10px] bg-gray-100">
+                    <div class="lg:py-12.5 md:py-10 py-8 lg:px-13.5 md:px-10.5 px-8.5">
+                        <ul class="flex items-center gap-2 text-[16px] text-yellow">
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                        </ul>
+                        <p class="small_letter lg:pt-5 md:pt-4 pt-3 lg:pb-7.5 md:pb-6.5 pb-5.5">I received great customer service from the specialists who helped me. I would recommend to anyone who wants quality.</p>
+                        <div class="flex items-center gap-4">
+                            <div>
+                                <img src="./assets/Avatar.png" alt="Avatar">
+                            </div>
+                            <div>
+                                <h4 class="lg:text-[20px] md:text-[18px] text-[16px] font-semibold">Viola Manisa</h4>
+                                <div class="flex items-center gap-2">
+                                    <div class="text-dark_green text-[8px] lg:py-1.5 py-1 lg:px-1.5 px-1 rounded-full bg-light_green font-bold">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                    <p class="lg:text-[14px] text-[12px] text-black-67 font-italic">Verified customer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-92.5 w-full lg:h-100 shadow-lg hover:shadow-xl duration-300 rounded-[10px] bg-gray-100">
+                    <div class="lg:py-12.5 md:py-10 py-8 lg:px-13.5 md:px-10.5 px-8.5">
+                        <ul class="flex items-center gap-2 text-[16px] text-yellow">
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                        </ul>
+                        <p class="small_letter lg:pt-5 md:pt-4 pt-3 lg:pb-7.5 md:pb-6.5 pb-5.5">I received great customer service from the specialists who helped me. I would recommend to anyone who wants quality.</p>
+                        <div class="flex items-center gap-4">
+                            <div>
+                                <img src="./assets/Avatar2.png" alt="Avatar">
+                            </div>
+                            <div>
+                                <h4 class="lg:text-[20px] md:text-[18px] text-[16px] font-semibold">Viola Manisa</h4>
+                                <div class="flex items-center gap-2">
+                                    <div class="text-dark_green text-[8px] lg:py-1.5 py-1 lg:px-1.5 px-1 rounded-full bg-light_green font-bold">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                    <p class="lg:text-[14px] text-[12px] text-black-67 font-italic">Verified customer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-92.5 w-full lg:h-100 shadow-lg hover:shadow-xl duration-300 rounded-[10px] bg-gray-100 md:translate-x-1/2 xl:translate-x-0 translate-x-0">
+                    <div class="lg:py-12.5 md:py-10 py-8 lg:px-13.5 md:px-10.5 px-8.5">
+                        <ul class="flex items-center gap-2 text-[16px] text-yellow">
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                            <li><i class="fa-regular fa-star"></i></li>
+                        </ul>
+                        <p class="small_letter lg:pt-5 md:pt-4 pt-3 lg:pb-7.5 md:pb-6.5 pb-5.5">I received great customer service from the specialists who helped me. I would recommend to anyone who wants quality.</p>
+                        <div class="flex items-center gap-4">
+                            <div>
+                                <img src="./assets/Avatar3.png" alt="Avatar">
+                            </div>
+                            <div>
+                                <h4 class="lg:text-[20px] md:text-[18px] text-[16px] font-semibold">Viola Manisa</h4>
+                                <div class="flex items-center gap-2">
+                                    <div class="text-dark_green text-[8px] lg:py-1.5 py-1 lg:px-1.5 px-1 rounded-full bg-light_green font-bold">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                    <p class="lg:text-[14px] text-[12px] text-black-67 font-italic">Verified customer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonial End -->
+
+    <section id="email" class="padding bg-black-31">
+        <div class="container">
+            <h2 class="section_heading-1 lg:w-223.25 w-full mx-auto text-white">Ready To Get Insured? Submit Your Request 
+            And Hear Back As Soon As Tomorroe.</h2>
+            <div class="lg:pb-7.5 md:pb-6.5 pb-5 lg:pt-5 md:pt-4 pt-3 flex flex-col md:flex-row items-center justify-center gap-2">
+                <input type="email" placeholder="Your Email" class="bg-white rounded-[10px] md:w-80 w-full lg:py-4.25 py-3.25 px-4 duration-300">
+                <button class="btn">Get started</button>
+            </div>
+            <p class="small_letter text-center md:w-138.75 w-full mx-auto">Get a response tomorrow if you submit by 9pm today. If we received after 9pm will get a reponse the following day.</p>
+        </div>
+    </section>
+
+    <!-- Input_Email End -->
+
+    <footer class="px-5">
+        <div class="container">
+            <div class="py-32.5 flex flex-col lg:flex-row justify-between lg:gap-2 gap-10">
+                <div>
+                    <div class="flex items-center xl:gap-5 gap-3.5">
+                        <div><img src="./assets/logo.png" alt="logo"></div>
+                        <h4 class="lg:text-[35px] md:text-[30px] text-[22px] font-bold">Pacific Corp.</h4>
+                    </div>
+                    <p class="small_letter pt-4 pb-8"> <span class="block">Build a modern and creative</span> website with crealand</p>
+                    <ul class="flex text-[16px] text-6A font-normal gap-1.5">
+                        <!-- google -->
+                        <li class="py-3 px-3 rounded-full bg-light_6A"><i class="fa-brands fa-google "></i></li>
+                        <!-- twitter -->
+                        <li class="py-3 px-3 rounded-full bg-light_6A"><i class="fa-brands fa-twitter"></i></li>
+                        <!-- instagram -->
+                        <li class="py-3 px-3 rounded-full bg-light_6A"><i class="fa-brands fa-instagram"></i></li>
+                        <!-- linkedin -->
+                        <li class="py-3 px-3 rounded-full bg-light_6A"><i class="fa-brands fa-linkedin"></i></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[18px] font-bold leading-6 pb-7.5">Products</h4>
+                    <ul class="grid grid-cols-1 gap-6 text-[18px] text-black-67 font-normal leading-4.5 gap-6">
+                        <li><a href="#">Landingpage</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Referral Program</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[18px] font-bold leading-6 pb-7.5">Services</h4>
+                    <ul class="grid grid-cols-1 gap-6 text-[18px] text-black-67 font-normal leading-4.5 gap-6">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Design</a></li>
+                        <li><a href="#">Themes</a></li>
+                        <li><a href="#">Illustrations</a></li>
+                        <li><a href="#">UI Kit</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[18px] font-bold leading-6 pb-7.5">Company</h4>
+                    <ul class="grid grid-cols-1 gap-6 text-[18px] text-black-67 font-normal leading-4.5 gap-6">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[18px] font-bold leading-6 pb-7.5">More</h4>
+                    <ul class="grid grid-cols-1 gap-6 text-[18px] text-black-67 font-normal leading-4.5 gap-6">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">License</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- footer End -->
+
+    <script src="./main.js"></script>
+</body>
+</html>
